@@ -699,10 +699,14 @@ LineamentIQ moves beyond conventional lineament extraction by combining geologic
 **Problem Statement:** GSH-ISR-01  
 **Organization:** Institute of Seismological Research (ISR), Gujarat
 
-| Contributor | GitHub | Core Responsibilities |
-|---|---|---|
-| **Punith Kumar** | [`@punithkumar-060308`](https://github.com/punithkumar-060308) | Full-Stack Geospatial Engineering, Multi-Stream Pipeline & Frontend Architecture |
-| **Tejas Shivaji** | [`@Tejas-Shivaji`](https://github.com/Tejas-Shivaji) | Seismic & SAR Validation, Site Shield Screening & Governance Audit Ledger |
+- **Team Name:** AstroMind
+- **Institution:** Dayananda Sagar University, Harohalli, Bengaluru Rural, Karnataka
+
+| Role | Name | GitHub / Email |
+| :--- | :--- | :--- |
+| **Team Lead** | Ashitha Anand Shet | `ashithaanandshet@gmail.com` |
+| **Team Member** | Tejas G | `@Tejas-Shivaji` · `tejasg3121@gmail.com` |
+| **Team Member** | Punithkumar B S | `@punithkumar-060308` · `punithkumar062008@gmail.com` |
 
 ---
 
