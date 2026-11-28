@@ -1,0 +1,16 @@
+.venv/
+venv/
+node_modules/
+frontend/node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+submission_bundle/
+submission_staging/
+*.zip
+.DS_Store
