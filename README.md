@@ -519,7 +519,7 @@ For local development without Docker:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/LineamentIQ.git
+git clone https://github.com/punithkumar-060308/LineamentIQ.git
 
 cd LineamentIQ
 ```
@@ -699,7 +699,10 @@ LineamentIQ moves beyond conventional lineament extraction by combining geologic
 **Problem Statement:** GSH-ISR-01  
 **Organization:** Institute of Seismological Research (ISR), Gujarat
 
-Team details and contributor information can be added here.
+| Contributor | GitHub | Core Responsibilities |
+|---|---|---|
+| **Punith Kumar** | [`@punithkumar-060308`](https://github.com/punithkumar-060308) | Full-Stack Geospatial Engineering, Multi-Stream Pipeline & Frontend Architecture |
+| **Tejas Shivaji** | [`@Tejas-Shivaji`](https://github.com/Tejas-Shivaji) | Seismic & SAR Validation, Site Shield Screening & Governance Audit Ledger |
 
 ---
 
