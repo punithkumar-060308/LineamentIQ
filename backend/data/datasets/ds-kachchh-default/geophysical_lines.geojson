@@ -1,0 +1,85 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "GP-1 Bhuj-Banni Seismic Line",
+        "method": "2D Seismic / ERT"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            69.68,
+            23.12
+          ],
+          [
+            69.72,
+            23.62
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "GP-2 Wagad ERT Profile",
+        "method": "2D Seismic / ERT"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            70.18,
+            23.26
+          ],
+          [
+            70.25,
+            23.48
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "GP-3 Anjar GPR Transect",
+        "method": "2D Seismic / ERT"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            69.98,
+            23.15
+          ],
+          [
+            70.18,
+            23.36
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "GP-4 Vigodi Gravity Profile",
+        "method": "2D Seismic / ERT"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            69.42,
+            23.35
+          ],
+          [
+            69.68,
+            23.56
+          ]
+        ]
+      }
+    }
+  ]
+}

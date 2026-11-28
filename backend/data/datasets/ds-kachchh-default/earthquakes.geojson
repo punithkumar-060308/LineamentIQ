@@ -1,0 +1,2129 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "us7000rktm",
+        "year": 2025,
+        "timestamp": "2025-12-25T23:00:05.553000+00:00",
+        "magnitude": 4.6,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.4196,
+          23.7096
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "us6000abp7",
+        "year": 2020,
+        "timestamp": "2020-06-14T14:43:08.390000+00:00",
+        "magnitude": 5.1,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.3548,
+          23.3821
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "us1000dagp",
+        "year": 2018,
+        "timestamp": "2018-03-28T22:33:05.980000+00:00",
+        "magnitude": 4.2,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.4448,
+          23.1716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usb000iztl",
+        "year": 2013,
+        "timestamp": "2013-07-29T13:07:03+00:00",
+        "magnitude": 4.0,
+        "depth_km": 20.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.4026,
+          23.2863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000jmzk",
+        "year": 2012,
+        "timestamp": "2012-06-19T20:14:05.720000+00:00",
+        "magnitude": 5.0,
+        "depth_km": 28.6,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.252,
+          23.647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000jhx2",
+        "year": 2012,
+        "timestamp": "2012-04-14T03:22:59.690000+00:00",
+        "magnitude": 4.0,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.439,
+          23.239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000j6d7",
+        "year": 2011,
+        "timestamp": "2011-08-13T02:59:12.930000+00:00",
+        "magnitude": 4.3,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.242,
+          23.321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000h3gw",
+        "year": 2009,
+        "timestamp": "2009-10-28T13:40:10.480000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.843,
+          23.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000h18d",
+        "year": 2009,
+        "timestamp": "2009-09-05T06:40:03.570000+00:00",
+        "magnitude": 4.0,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.249,
+          23.123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000g39n",
+        "year": 2008,
+        "timestamp": "2008-04-07T09:00:53.080000+00:00",
+        "magnitude": 3.8,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.445,
+          23.147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000fq37",
+        "year": 2007,
+        "timestamp": "2007-10-08T01:12:34.710000+00:00",
+        "magnitude": 4.5,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.983,
+          23.104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000f93d",
+        "year": 2007,
+        "timestamp": "2007-04-08T16:20:13.550000+00:00",
+        "magnitude": 4.2,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.187,
+          23.083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000em1v",
+        "year": 2006,
+        "timestamp": "2006-06-23T05:34:06.400000+00:00",
+        "magnitude": 4.8,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.116,
+          23.462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000eggr",
+        "year": 2006,
+        "timestamp": "2006-05-07T14:54:57.560000+00:00",
+        "magnitude": 4.0,
+        "depth_km": 26.9,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.196,
+          23.144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000ee4h",
+        "year": 2006,
+        "timestamp": "2006-04-10T22:05:43.060000+00:00",
+        "magnitude": 4.9,
+        "depth_km": 20.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.074,
+          23.467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000ca4v",
+        "year": 2003,
+        "timestamp": "2003-10-11T09:47:53.620000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.916,
+          23.375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000c467",
+        "year": 2003,
+        "timestamp": "2003-08-05T11:08:01.910000+00:00",
+        "magnitude": 5.0,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.435,
+          23.689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000bqg0",
+        "year": 2003,
+        "timestamp": "2003-02-11T19:27:14.670000+00:00",
+        "magnitude": 4.5,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.218,
+          23.386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000bawa",
+        "year": 2002,
+        "timestamp": "2002-08-29T22:24:47.950000+00:00",
+        "magnitude": 3.8,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.263,
+          23.063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000ba52",
+        "year": 2002,
+        "timestamp": "2002-08-18T16:03:35.700000+00:00",
+        "magnitude": 3.9,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.234,
+          23.236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000b9kq",
+        "year": 2002,
+        "timestamp": "2002-08-09T21:00:55.890000+00:00",
+        "magnitude": 4.6,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.306,
+          23.409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000b32x",
+        "year": 2002,
+        "timestamp": "2002-04-24T17:08:48.110000+00:00",
+        "magnitude": 4.0,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.024,
+          23.393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000b1bn",
+        "year": 2002,
+        "timestamp": "2002-03-30T06:17:46.640000+00:00",
+        "magnitude": 4.5,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.345,
+          23.483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000b177",
+        "year": 2002,
+        "timestamp": "2002-03-27T22:29:34.750000+00:00",
+        "magnitude": 4.2,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.983,
+          23.579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000awq7",
+        "year": 2002,
+        "timestamp": "2002-01-18T13:44:45.350000+00:00",
+        "magnitude": 4.2,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.757,
+          23.148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000aw4u",
+        "year": 2002,
+        "timestamp": "2002-01-09T23:52:41.930000+00:00",
+        "magnitude": 4.8,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.203,
+          23.557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000atur",
+        "year": 2001,
+        "timestamp": "2001-12-01T22:03:22.300000+00:00",
+        "magnitude": 4.1,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.076,
+          23.201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000atcx",
+        "year": 2001,
+        "timestamp": "2001-11-24T02:42:39.650000+00:00",
+        "magnitude": 4.6,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.414,
+          23.615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000aq5c",
+        "year": 2001,
+        "timestamp": "2001-10-03T00:48:02.840000+00:00",
+        "magnitude": 3.9,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.973,
+          23.207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000aphw",
+        "year": 2001,
+        "timestamp": "2001-09-21T02:40:37.710000+00:00",
+        "magnitude": 4.5,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.075,
+          23.468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000apgz",
+        "year": 2001,
+        "timestamp": "2001-09-20T13:34:29.900000+00:00",
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.28,
+          23.573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000aktx",
+        "year": 2001,
+        "timestamp": "2001-08-04T11:24:35.390000+00:00",
+        "magnitude": 4.3,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.265,
+          23.307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000aks8",
+        "year": 2001,
+        "timestamp": "2001-08-03T04:24:20.800000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.026,
+          23.53
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000aknk",
+        "year": 2001,
+        "timestamp": "2001-08-01T06:20:06.040000+00:00",
+        "magnitude": 4.0,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.405,
+          23.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000ak78",
+        "year": 2001,
+        "timestamp": "2001-07-26T11:36:59.230000+00:00",
+        "magnitude": 4.2,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.208,
+          23.725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000ajj7",
+        "year": 2001,
+        "timestamp": "2001-07-15T00:04:27.020000+00:00",
+        "magnitude": 4.2,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.367,
+          23.705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000ajd8",
+        "year": 2001,
+        "timestamp": "2001-07-11T22:37:31+00:00",
+        "magnitude": 3.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.419,
+          23.507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000ahyb",
+        "year": 2001,
+        "timestamp": "2001-07-04T02:15:14.350000+00:00",
+        "magnitude": 4.1,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.129,
+          23.285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000ahry",
+        "year": 2001,
+        "timestamp": "2001-06-30T20:19:48.490000+00:00",
+        "magnitude": 4.5,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.06,
+          23.365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000agur",
+        "year": 2001,
+        "timestamp": "2001-06-17T16:02:27.210000+00:00",
+        "magnitude": 4.2,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.088,
+          23.607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000aeve",
+        "year": 2001,
+        "timestamp": "2001-05-13T04:05:40.220000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.213,
+          23.376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000aejz",
+        "year": 2001,
+        "timestamp": "2001-05-07T16:44:04.740000+00:00",
+        "magnitude": 3.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.223,
+          23.122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000aehq",
+        "year": 2001,
+        "timestamp": "2001-05-06T22:58:51.270000+00:00",
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.049,
+          23.462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000aegr",
+        "year": 2001,
+        "timestamp": "2001-05-06T07:42:32.070000+00:00",
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.092,
+          23.406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000advu",
+        "year": 2001,
+        "timestamp": "2001-04-24T06:05:45.110000+00:00",
+        "magnitude": 4.1,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.162,
+          23.377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000adcc",
+        "year": 2001,
+        "timestamp": "2001-04-16T14:25:59.300000+00:00",
+        "magnitude": 4.1,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.098,
+          23.464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000abrb",
+        "year": 2001,
+        "timestamp": "2001-03-19T20:06:48.330000+00:00",
+        "magnitude": 4.9,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.105,
+          23.393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000abcv",
+        "year": 2001,
+        "timestamp": "2001-03-14T10:42:08.380000+00:00",
+        "magnitude": 4.5,
+        "depth_km": 28.8,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.329,
+          23.383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000abay",
+        "year": 2001,
+        "timestamp": "2001-03-13T12:05:44.070000+00:00",
+        "magnitude": 3.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.128,
+          23.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000ab7r",
+        "year": 2001,
+        "timestamp": "2001-03-11T12:38:28.550000+00:00",
+        "magnitude": 4.0,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.847,
+          23.603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000ab57",
+        "year": 2001,
+        "timestamp": "2001-03-09T12:40:54.310000+00:00",
+        "magnitude": 4.2,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.072,
+          23.622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000ab35",
+        "year": 2001,
+        "timestamp": "2001-03-08T02:56:17.970000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.172,
+          23.483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000aasp",
+        "year": 2001,
+        "timestamp": "2001-03-02T21:56:47.740000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.232,
+          23.391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000aan5",
+        "year": 2001,
+        "timestamp": "2001-03-01T00:53:16.060000+00:00",
+        "magnitude": 4.5,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.276,
+          23.236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000aaks",
+        "year": 2001,
+        "timestamp": "2001-02-28T14:33:39.090000+00:00",
+        "magnitude": 4.3,
+        "depth_km": 27.6,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.285,
+          23.283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000aa3c",
+        "year": 2001,
+        "timestamp": "2001-02-22T02:13:00.210000+00:00",
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.291,
+          23.329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a9xe",
+        "year": 2001,
+        "timestamp": "2001-02-19T09:21:58.590000+00:00",
+        "magnitude": 4.2,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.102,
+          23.523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a9xc",
+        "year": 2001,
+        "timestamp": "2001-02-19T08:24:20.160000+00:00",
+        "magnitude": 5.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.072,
+          23.568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a9wv",
+        "year": 2001,
+        "timestamp": "2001-02-19T02:11:09.380000+00:00",
+        "magnitude": 4.6,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.107,
+          23.517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a9pb",
+        "year": 2001,
+        "timestamp": "2001-02-15T10:04:36.390000+00:00",
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.293,
+          23.272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a9p5",
+        "year": 2001,
+        "timestamp": "2001-02-15T07:22:47.700000+00:00",
+        "magnitude": 4.0,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.229,
+          23.232
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a9p2",
+        "year": 2001,
+        "timestamp": "2001-02-15T05:38:30.830000+00:00",
+        "magnitude": 4.8,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.29,
+          23.251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a9gq",
+        "year": 2001,
+        "timestamp": "2001-02-11T23:39:41.380000+00:00",
+        "magnitude": 3.8,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.301,
+          23.342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a9g5",
+        "year": 2001,
+        "timestamp": "2001-02-11T15:29:39.050000+00:00",
+        "magnitude": 4.5,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.311,
+          23.274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a9fw",
+        "year": 2001,
+        "timestamp": "2001-02-11T10:48:32.220000+00:00",
+        "magnitude": 3.9,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.177,
+          23.273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a9d0",
+        "year": 2001,
+        "timestamp": "2001-02-10T05:37:32.450000+00:00",
+        "magnitude": 3.8,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.434,
+          23.572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a9bc",
+        "year": 2001,
+        "timestamp": "2001-02-09T12:37:01.780000+00:00",
+        "magnitude": 4.8,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.371,
+          23.357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a9b5",
+        "year": 2001,
+        "timestamp": "2001-02-09T10:07:38.890000+00:00",
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.019,
+          23.639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a99q",
+        "year": 2001,
+        "timestamp": "2001-02-08T16:54:41.020000+00:00",
+        "magnitude": 5.1,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.425,
+          23.654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a98g",
+        "year": 2001,
+        "timestamp": "2001-02-08T03:25:54.140000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.293,
+          23.357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a93c",
+        "year": 2001,
+        "timestamp": "2001-02-05T02:59:36.100000+00:00",
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.048,
+          23.515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a92m",
+        "year": 2001,
+        "timestamp": "2001-02-04T17:23:13.720000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.307,
+          23.351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a92e",
+        "year": 2001,
+        "timestamp": "2001-02-04T15:34:06.300000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.107,
+          23.465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a916",
+        "year": 2001,
+        "timestamp": "2001-02-04T04:50:33.980000+00:00",
+        "magnitude": 4.1,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.092,
+          23.248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a914",
+        "year": 2001,
+        "timestamp": "2001-02-04T04:47:24.350000+00:00",
+        "magnitude": 4.5,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.126,
+          23.519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8z5",
+        "year": 2001,
+        "timestamp": "2001-02-03T10:06:36.900000+00:00",
+        "magnitude": 4.5,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.088,
+          23.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8z3",
+        "year": 2001,
+        "timestamp": "2001-02-03T09:19:37.980000+00:00",
+        "magnitude": 3.9,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.999,
+          23.403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8yc",
+        "year": 2001,
+        "timestamp": "2001-02-03T03:04:32.890000+00:00",
+        "magnitude": 5.3,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.435,
+          23.655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8vm",
+        "year": 2001,
+        "timestamp": "2001-02-01T22:29:34.710000+00:00",
+        "magnitude": 4.6,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.185,
+          23.48
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8vj",
+        "year": 2001,
+        "timestamp": "2001-02-01T22:20:48.340000+00:00",
+        "magnitude": 4.2,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.204,
+          23.197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8vc",
+        "year": 2001,
+        "timestamp": "2001-02-01T21:06:58.080000+00:00",
+        "magnitude": 4.1,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.365,
+          23.165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8t6",
+        "year": 2001,
+        "timestamp": "2001-01-31T23:36:10.900000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.07,
+          23.205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8rr",
+        "year": 2001,
+        "timestamp": "2001-01-31T09:42:22.080000+00:00",
+        "magnitude": 4.9,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.425,
+          23.372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8rh",
+        "year": 2001,
+        "timestamp": "2001-01-31T07:32:33.100000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.265,
+          23.518
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8r8",
+        "year": 2001,
+        "timestamp": "2001-01-31T04:41:07.570000+00:00",
+        "magnitude": 4.0,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.01,
+          23.392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8r2",
+        "year": 2001,
+        "timestamp": "2001-01-31T03:34:56.630000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.403,
+          23.379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8qz",
+        "year": 2001,
+        "timestamp": "2001-01-31T01:56:07.080000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.043,
+          23.439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8qk",
+        "year": 2001,
+        "timestamp": "2001-01-30T18:19:56.360000+00:00",
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.271,
+          23.283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8pf",
+        "year": 2001,
+        "timestamp": "2001-01-30T03:16:42.310000+00:00",
+        "magnitude": 4.1,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.095,
+          23.345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8nx",
+        "year": 2001,
+        "timestamp": "2001-01-29T23:54:58.310000+00:00",
+        "magnitude": 4.8,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.28,
+          23.436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8nd",
+        "year": 2001,
+        "timestamp": "2001-01-29T19:17:53.280000+00:00",
+        "magnitude": 4.2,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.004,
+          23.378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8nc",
+        "year": 2001,
+        "timestamp": "2001-01-29T19:14:53.590000+00:00",
+        "magnitude": 4.0,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.423,
+          23.353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8m5",
+        "year": 2001,
+        "timestamp": "2001-01-29T01:39:03.510000+00:00",
+        "magnitude": 4.8,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.973,
+          23.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8ky",
+        "year": 2001,
+        "timestamp": "2001-01-28T23:31:07.880000+00:00",
+        "magnitude": 3.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.006,
+          23.507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8ka",
+        "year": 2001,
+        "timestamp": "2001-01-28T19:42:18.330000+00:00",
+        "magnitude": 4.3,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.001,
+          23.401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8k5",
+        "year": 2001,
+        "timestamp": "2001-01-28T18:03:43.120000+00:00",
+        "magnitude": 4.0,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.393,
+          23.454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8k3",
+        "year": 2001,
+        "timestamp": "2001-01-28T17:15:22.710000+00:00",
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.907,
+          23.18
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8je",
+        "year": 2001,
+        "timestamp": "2001-01-28T11:10:43.610000+00:00",
+        "magnitude": 5.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.387,
+          23.252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8jb",
+        "year": 2001,
+        "timestamp": "2001-01-28T10:43:36.260000+00:00",
+        "magnitude": 3.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.036,
+          23.186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8hv",
+        "year": 2001,
+        "timestamp": "2001-01-28T03:26:11.180000+00:00",
+        "magnitude": 4.3,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.02,
+          23.345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8gr",
+        "year": 2001,
+        "timestamp": "2001-01-27T11:24:21.440000+00:00",
+        "magnitude": 4.6,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.45,
+          23.273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8g7",
+        "year": 2001,
+        "timestamp": "2001-01-27T04:36:08.410000+00:00",
+        "magnitude": 4.8,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.001,
+          23.655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8g3",
+        "year": 2001,
+        "timestamp": "2001-01-27T03:50:01.530000+00:00",
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.232,
+          23.472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8fh",
+        "year": 2001,
+        "timestamp": "2001-01-26T18:19:44.030000+00:00",
+        "magnitude": 4.7,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.406,
+          23.544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8f5",
+        "year": 2001,
+        "timestamp": "2001-01-26T15:10:57.900000+00:00",
+        "magnitude": 4.8,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.185,
+          23.238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8ez",
+        "year": 2001,
+        "timestamp": "2001-01-26T13:30:22.410000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.068,
+          23.562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8ep",
+        "year": 2001,
+        "timestamp": "2001-01-26T09:08:22.260000+00:00",
+        "magnitude": 4.8,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.192,
+          23.248
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8eh",
+        "year": 2001,
+        "timestamp": "2001-01-26T08:03:16.410000+00:00",
+        "magnitude": 4.6,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.152,
+          23.478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8ec",
+        "year": 2001,
+        "timestamp": "2001-01-26T07:32:28.740000+00:00",
+        "magnitude": 5.5,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.981,
+          23.316
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8eb",
+        "year": 2001,
+        "timestamp": "2001-01-26T06:48:49.920000+00:00",
+        "magnitude": 4.4,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.599,
+          23.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8e8",
+        "year": 2001,
+        "timestamp": "2001-01-26T06:04:51.010000+00:00",
+        "magnitude": 4.9,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.221,
+          23.479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8e7",
+        "year": 2001,
+        "timestamp": "2001-01-26T05:59:06.830000+00:00",
+        "magnitude": 4.8,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.391,
+          23.363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8e2",
+        "year": 2001,
+        "timestamp": "2001-01-26T04:48:14.250000+00:00",
+        "magnitude": 5.1,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.348,
+          23.249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8dz",
+        "year": 2001,
+        "timestamp": "2001-01-26T04:23:41.970000+00:00",
+        "magnitude": 5.2,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.964,
+          23.272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8dy",
+        "year": 2001,
+        "timestamp": "2001-01-26T03:58:59.250000+00:00",
+        "magnitude": 4.9,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.967,
+          23.262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8du",
+        "year": 2001,
+        "timestamp": "2001-01-26T03:33:29.170000+00:00",
+        "magnitude": 5.3,
+        "depth_km": 10.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.836,
+          23.245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp000a8ds",
+        "year": 2001,
+        "timestamp": "2001-01-26T03:16:40.500000+00:00",
+        "magnitude": 7.7,
+        "depth_km": 16.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.232,
+          23.419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "usp0004kyn",
+        "year": 1991,
+        "timestamp": "1991-01-20T19:44:58.890000+00:00",
+        "magnitude": 4.9,
+        "depth_km": 33.0,
+        "source_fault": "usgs_live"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.708,
+          23.399
+        ]
+      }
+    }
+  ]
+}

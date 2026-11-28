@@ -1,0 +1,11 @@
+[project]
+name = "lineamentiq-backend"
+version = "1.0.0"
+description = "LineamentIQ — Expert-in-the-loop satellite lineament & active fault mapping system (GSH-ISR-01)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_default_fixture_loop_scope = "function"
+filterwarnings = ["ignore::DeprecationWarning"]

@@ -1,0 +1,3425 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-000",
+        "year": 2001,
+        "timestamp": "2001-10-03T08:15:00Z",
+        "magnitude": 3.6,
+        "depth_km": 15.2,
+        "strike_proxy_deg": 91.8,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.95119,
+          23.35929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-001",
+        "year": 2006,
+        "timestamp": "2006-09-08T17:15:00Z",
+        "magnitude": 4.3,
+        "depth_km": 16.1,
+        "strike_proxy_deg": 100.6,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.74197,
+          23.35043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-002",
+        "year": 2026,
+        "timestamp": "2026-09-10T16:15:00Z",
+        "magnitude": 2.7,
+        "depth_km": 8.2,
+        "strike_proxy_deg": 95.8,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.9185,
+          23.31108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-003",
+        "year": 1987,
+        "timestamp": "1987-01-04T15:15:00Z",
+        "magnitude": 3.5,
+        "depth_km": 7.0,
+        "strike_proxy_deg": 111.8,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.10065,
+          23.3175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-004",
+        "year": 1991,
+        "timestamp": "1991-06-02T04:15:00Z",
+        "magnitude": 2.8,
+        "depth_km": 7.7,
+        "strike_proxy_deg": 103.4,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.86526,
+          23.32477
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-005",
+        "year": 1994,
+        "timestamp": "1994-02-07T21:15:00Z",
+        "magnitude": 3.2,
+        "depth_km": 23.7,
+        "strike_proxy_deg": 97.3,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.56462,
+          23.37283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-006",
+        "year": 2015,
+        "timestamp": "2015-06-09T09:15:00Z",
+        "magnitude": 3.5,
+        "depth_km": 11.9,
+        "strike_proxy_deg": 89.6,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.90516,
+          23.32881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-007",
+        "year": 2010,
+        "timestamp": "2010-01-01T15:15:00Z",
+        "magnitude": 4.1,
+        "depth_km": 7.3,
+        "strike_proxy_deg": 100.4,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.99553,
+          23.30188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-008",
+        "year": 2017,
+        "timestamp": "2017-04-16T15:15:00Z",
+        "magnitude": 5.0,
+        "depth_km": 21.1,
+        "strike_proxy_deg": 87.3,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.61748,
+          23.36149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-009",
+        "year": 2024,
+        "timestamp": "2024-12-05T01:15:00Z",
+        "magnitude": 4.5,
+        "depth_km": 11.4,
+        "strike_proxy_deg": 98.6,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.01332,
+          23.31057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-010",
+        "year": 2018,
+        "timestamp": "2018-02-19T02:15:00Z",
+        "magnitude": 2.6,
+        "depth_km": 23.7,
+        "strike_proxy_deg": 99.3,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.78291,
+          23.35796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-011",
+        "year": 1995,
+        "timestamp": "1995-12-13T12:15:00Z",
+        "magnitude": 4.3,
+        "depth_km": 24.5,
+        "strike_proxy_deg": 98.1,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.58331,
+          23.39926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-012",
+        "year": 2001,
+        "timestamp": "2001-11-04T09:15:00Z",
+        "magnitude": 4.8,
+        "depth_km": 7.8,
+        "strike_proxy_deg": 101.8,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.86197,
+          23.33975
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-013",
+        "year": 2002,
+        "timestamp": "2002-08-02T12:15:00Z",
+        "magnitude": 5.3,
+        "depth_km": 15.0,
+        "strike_proxy_deg": 96.3,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.02151,
+          23.33654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-014",
+        "year": 2000,
+        "timestamp": "2000-09-21T08:15:00Z",
+        "magnitude": 2.1,
+        "depth_km": 22.3,
+        "strike_proxy_deg": 91.0,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.81944,
+          23.30763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-015",
+        "year": 1996,
+        "timestamp": "1996-05-04T23:15:00Z",
+        "magnitude": 4.0,
+        "depth_km": 18.3,
+        "strike_proxy_deg": 99.6,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.57841,
+          23.3527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-016",
+        "year": 2024,
+        "timestamp": "2024-07-15T00:15:00Z",
+        "magnitude": 4.6,
+        "depth_km": 8.5,
+        "strike_proxy_deg": 94.4,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.01139,
+          23.33124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-017",
+        "year": 2025,
+        "timestamp": "2025-02-25T16:15:00Z",
+        "magnitude": 3.6,
+        "depth_km": 13.5,
+        "strike_proxy_deg": 103.7,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.56252,
+          23.37475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-018",
+        "year": 1994,
+        "timestamp": "1994-10-12T17:15:00Z",
+        "magnitude": 3.0,
+        "depth_km": 4.2,
+        "strike_proxy_deg": 86.9,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.68066,
+          23.38391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-019",
+        "year": 2004,
+        "timestamp": "2004-08-03T07:15:00Z",
+        "magnitude": 3.0,
+        "depth_km": 16.9,
+        "strike_proxy_deg": 102.1,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.87638,
+          23.33403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-020",
+        "year": 2000,
+        "timestamp": "2000-01-26T00:15:00Z",
+        "magnitude": 3.2,
+        "depth_km": 16.3,
+        "strike_proxy_deg": 98.5,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.78585,
+          23.35238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-021",
+        "year": 2007,
+        "timestamp": "2007-10-23T11:15:00Z",
+        "magnitude": 3.5,
+        "depth_km": 12.8,
+        "strike_proxy_deg": 92.4,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.90755,
+          23.32977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-022",
+        "year": 2003,
+        "timestamp": "2003-11-08T17:15:00Z",
+        "magnitude": 3.8,
+        "depth_km": 15.8,
+        "strike_proxy_deg": 106.9,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.97035,
+          23.3301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-023",
+        "year": 1989,
+        "timestamp": "1989-02-14T20:15:00Z",
+        "magnitude": 3.5,
+        "depth_km": 19.8,
+        "strike_proxy_deg": 97.5,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.89449,
+          23.32961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-024",
+        "year": 2008,
+        "timestamp": "2008-06-13T12:15:00Z",
+        "magnitude": 2.7,
+        "depth_km": 25.5,
+        "strike_proxy_deg": 105.8,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.05433,
+          23.28976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-025",
+        "year": 2014,
+        "timestamp": "2014-05-04T05:15:00Z",
+        "magnitude": 4.7,
+        "depth_km": 12.2,
+        "strike_proxy_deg": 89.5,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.86202,
+          23.35203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-026",
+        "year": 2019,
+        "timestamp": "2019-11-03T04:15:00Z",
+        "magnitude": 4.2,
+        "depth_km": 22.9,
+        "strike_proxy_deg": 99.2,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.72009,
+          23.35198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-027",
+        "year": 2001,
+        "timestamp": "2001-04-26T21:15:00Z",
+        "magnitude": 4.7,
+        "depth_km": 25.6,
+        "strike_proxy_deg": 100.5,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.5722,
+          23.3608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-028",
+        "year": 2004,
+        "timestamp": "2004-04-18T01:15:00Z",
+        "magnitude": 3.4,
+        "depth_km": 23.3,
+        "strike_proxy_deg": 105.6,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.67179,
+          23.37586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-029",
+        "year": 1987,
+        "timestamp": "1987-09-10T04:15:00Z",
+        "magnitude": 4.6,
+        "depth_km": 16.0,
+        "strike_proxy_deg": 94.5,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.50188,
+          23.35374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-030",
+        "year": 2016,
+        "timestamp": "2016-08-23T04:15:00Z",
+        "magnitude": 2.7,
+        "depth_km": 7.1,
+        "strike_proxy_deg": 88.1,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.51329,
+          23.39019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-031",
+        "year": 1994,
+        "timestamp": "1994-11-08T23:15:00Z",
+        "magnitude": 3.4,
+        "depth_km": 12.7,
+        "strike_proxy_deg": 99.5,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.69991,
+          23.35637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-032",
+        "year": 2003,
+        "timestamp": "2003-08-15T21:15:00Z",
+        "magnitude": 3.8,
+        "depth_km": 20.1,
+        "strike_proxy_deg": 108.7,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.67707,
+          23.38354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KMF-033",
+        "year": 2013,
+        "timestamp": "2013-04-11T02:15:00Z",
+        "magnitude": 3.4,
+        "depth_km": 10.8,
+        "strike_proxy_deg": 90.4,
+        "source_fault": "REF-KMF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.52789,
+          23.36841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-000",
+        "year": 2002,
+        "timestamp": "2002-03-26T06:15:00Z",
+        "magnitude": 3.5,
+        "depth_km": 16.8,
+        "strike_proxy_deg": 87.1,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.54452,
+          23.15068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-001",
+        "year": 2017,
+        "timestamp": "2017-10-01T19:15:00Z",
+        "magnitude": 3.2,
+        "depth_km": 4.5,
+        "strike_proxy_deg": 99.4,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.88715,
+          23.14293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-002",
+        "year": 1988,
+        "timestamp": "1988-02-05T09:15:00Z",
+        "magnitude": 2.2,
+        "depth_km": 9.7,
+        "strike_proxy_deg": 81.9,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.97537,
+          23.11332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-003",
+        "year": 2017,
+        "timestamp": "2017-03-26T01:15:00Z",
+        "magnitude": 3.7,
+        "depth_km": 6.6,
+        "strike_proxy_deg": 88.4,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.97622,
+          23.15197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-004",
+        "year": 2001,
+        "timestamp": "2001-10-02T20:15:00Z",
+        "magnitude": 4.9,
+        "depth_km": 19.5,
+        "strike_proxy_deg": 96.7,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.60056,
+          23.16101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-005",
+        "year": 2013,
+        "timestamp": "2013-02-08T20:15:00Z",
+        "magnitude": 3.4,
+        "depth_km": 5.1,
+        "strike_proxy_deg": 80.3,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.80897,
+          23.1713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-006",
+        "year": 2022,
+        "timestamp": "2022-09-18T15:15:00Z",
+        "magnitude": 3.6,
+        "depth_km": 5.6,
+        "strike_proxy_deg": 99.2,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.55533,
+          23.15533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-007",
+        "year": 2007,
+        "timestamp": "2007-11-03T10:15:00Z",
+        "magnitude": 4.2,
+        "depth_km": 18.8,
+        "strike_proxy_deg": 94.4,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.86562,
+          23.16569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-008",
+        "year": 2003,
+        "timestamp": "2003-11-12T21:15:00Z",
+        "magnitude": 3.7,
+        "depth_km": 21.4,
+        "strike_proxy_deg": 77.5,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.64041,
+          23.18355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-009",
+        "year": 2001,
+        "timestamp": "2001-08-17T22:15:00Z",
+        "magnitude": 4.8,
+        "depth_km": 9.1,
+        "strike_proxy_deg": 85.1,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.55236,
+          23.16324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-010",
+        "year": 2020,
+        "timestamp": "2020-04-26T07:15:00Z",
+        "magnitude": 2.7,
+        "depth_km": 20.1,
+        "strike_proxy_deg": 94.4,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.96914,
+          23.1452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-011",
+        "year": 2005,
+        "timestamp": "2005-02-25T16:15:00Z",
+        "magnitude": 4.4,
+        "depth_km": 4.6,
+        "strike_proxy_deg": 92.5,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.59702,
+          23.17055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-012",
+        "year": 2010,
+        "timestamp": "2010-11-19T17:15:00Z",
+        "magnitude": 3.5,
+        "depth_km": 9.0,
+        "strike_proxy_deg": 90.7,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.92311,
+          23.16366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-013",
+        "year": 2025,
+        "timestamp": "2025-06-22T01:15:00Z",
+        "magnitude": 3.0,
+        "depth_km": 20.1,
+        "strike_proxy_deg": 91.6,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.75123,
+          23.14815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-014",
+        "year": 1991,
+        "timestamp": "1991-11-18T03:15:00Z",
+        "magnitude": 4.5,
+        "depth_km": 13.6,
+        "strike_proxy_deg": 91.8,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.62636,
+          23.14961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-015",
+        "year": 2019,
+        "timestamp": "2019-06-14T15:15:00Z",
+        "magnitude": 3.9,
+        "depth_km": 14.8,
+        "strike_proxy_deg": 96.0,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.88543,
+          23.15201
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-016",
+        "year": 2007,
+        "timestamp": "2007-06-25T18:15:00Z",
+        "magnitude": 3.9,
+        "depth_km": 25.4,
+        "strike_proxy_deg": 93.5,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.70821,
+          23.16719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-017",
+        "year": 2026,
+        "timestamp": "2026-08-06T21:15:00Z",
+        "magnitude": 3.2,
+        "depth_km": 17.8,
+        "strike_proxy_deg": 85.2,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.63534,
+          23.13964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-018",
+        "year": 1991,
+        "timestamp": "1991-12-24T17:15:00Z",
+        "magnitude": 3.5,
+        "depth_km": 21.2,
+        "strike_proxy_deg": 91.3,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.65311,
+          23.14342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-019",
+        "year": 2001,
+        "timestamp": "2001-10-10T21:15:00Z",
+        "magnitude": 4.3,
+        "depth_km": 15.4,
+        "strike_proxy_deg": 88.9,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.8843,
+          23.14959
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-020",
+        "year": 1992,
+        "timestamp": "1992-09-03T21:15:00Z",
+        "magnitude": 5.2,
+        "depth_km": 14.9,
+        "strike_proxy_deg": 84.1,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.60953,
+          23.16748
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-KHF-021",
+        "year": 2025,
+        "timestamp": "2025-05-12T08:15:00Z",
+        "magnitude": 3.4,
+        "depth_km": 10.5,
+        "strike_proxy_deg": 96.6,
+        "source_fault": "REF-KHF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.62169,
+          23.16394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-000",
+        "year": 2018,
+        "timestamp": "2018-06-12T02:15:00Z",
+        "magnitude": 3.6,
+        "depth_km": 13.4,
+        "strike_proxy_deg": 83.4,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.21142,
+          23.39064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-001",
+        "year": 2001,
+        "timestamp": "2001-11-22T23:15:00Z",
+        "magnitude": 3.5,
+        "depth_km": 8.3,
+        "strike_proxy_deg": 83.7,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.15957,
+          23.35929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-002",
+        "year": 1993,
+        "timestamp": "1993-01-05T14:15:00Z",
+        "magnitude": 2.7,
+        "depth_km": 9.8,
+        "strike_proxy_deg": 79.6,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.27317,
+          23.39675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-003",
+        "year": 2008,
+        "timestamp": "2008-06-10T04:15:00Z",
+        "magnitude": 3.3,
+        "depth_km": 13.5,
+        "strike_proxy_deg": 88.4,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.17851,
+          23.38477
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-004",
+        "year": 2013,
+        "timestamp": "2013-09-27T05:15:00Z",
+        "magnitude": 3.9,
+        "depth_km": 14.0,
+        "strike_proxy_deg": 82.4,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.13372,
+          23.36957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-005",
+        "year": 1992,
+        "timestamp": "1992-11-06T06:15:00Z",
+        "magnitude": 4.2,
+        "depth_km": 23.5,
+        "strike_proxy_deg": 83.9,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.35162,
+          23.4208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-006",
+        "year": 2005,
+        "timestamp": "2005-08-08T20:15:00Z",
+        "magnitude": 3.3,
+        "depth_km": 16.8,
+        "strike_proxy_deg": 82.3,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.31043,
+          23.42312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-007",
+        "year": 2021,
+        "timestamp": "2021-05-06T15:15:00Z",
+        "magnitude": 2.6,
+        "depth_km": 10.8,
+        "strike_proxy_deg": 83.8,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.13815,
+          23.37249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-008",
+        "year": 2010,
+        "timestamp": "2010-05-10T08:15:00Z",
+        "magnitude": 3.8,
+        "depth_km": 11.4,
+        "strike_proxy_deg": 87.2,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.1694,
+          23.40407
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-009",
+        "year": 1999,
+        "timestamp": "1999-04-22T14:15:00Z",
+        "magnitude": 3.2,
+        "depth_km": 11.6,
+        "strike_proxy_deg": 78.8,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.32749,
+          23.43935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-010",
+        "year": 2001,
+        "timestamp": "2001-12-08T08:15:00Z",
+        "magnitude": 4.3,
+        "depth_km": 15.4,
+        "strike_proxy_deg": 87.0,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.30922,
+          23.41286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-011",
+        "year": 1998,
+        "timestamp": "1998-07-14T10:15:00Z",
+        "magnitude": 3.0,
+        "depth_km": 24.7,
+        "strike_proxy_deg": 73.5,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.07819,
+          23.38712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-012",
+        "year": 2014,
+        "timestamp": "2014-09-17T14:15:00Z",
+        "magnitude": 4.9,
+        "depth_km": 16.4,
+        "strike_proxy_deg": 84.6,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.23674,
+          23.41714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-013",
+        "year": 2018,
+        "timestamp": "2018-03-20T03:15:00Z",
+        "magnitude": 2.8,
+        "depth_km": 22.7,
+        "strike_proxy_deg": 96.7,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.28916,
+          23.38255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-014",
+        "year": 2009,
+        "timestamp": "2009-04-15T21:15:00Z",
+        "magnitude": 3.4,
+        "depth_km": 6.1,
+        "strike_proxy_deg": 83.0,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.20323,
+          23.39002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-015",
+        "year": 1997,
+        "timestamp": "1997-07-21T01:15:00Z",
+        "magnitude": 5.5,
+        "depth_km": 11.6,
+        "strike_proxy_deg": 83.6,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.11138,
+          23.35952
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-016",
+        "year": 2024,
+        "timestamp": "2024-12-14T14:15:00Z",
+        "magnitude": 2.7,
+        "depth_km": 15.9,
+        "strike_proxy_deg": 75.4,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.24278,
+          23.39412
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-017",
+        "year": 2004,
+        "timestamp": "2004-08-27T11:15:00Z",
+        "magnitude": 4.8,
+        "depth_km": 17.4,
+        "strike_proxy_deg": 85.3,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.22792,
+          23.40048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-018",
+        "year": 2011,
+        "timestamp": "2011-09-12T09:15:00Z",
+        "magnitude": 3.2,
+        "depth_km": 23.8,
+        "strike_proxy_deg": 80.5,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.24991,
+          23.3887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-019",
+        "year": 2001,
+        "timestamp": "2001-04-23T01:15:00Z",
+        "magnitude": 4.8,
+        "depth_km": 14.8,
+        "strike_proxy_deg": 97.9,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.26133,
+          23.40215
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-020",
+        "year": 1996,
+        "timestamp": "1996-12-09T10:15:00Z",
+        "magnitude": 2.7,
+        "depth_km": 12.0,
+        "strike_proxy_deg": 83.4,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.38026,
+          23.38761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-021",
+        "year": 2025,
+        "timestamp": "2025-03-18T11:15:00Z",
+        "magnitude": 4.2,
+        "depth_km": 24.7,
+        "strike_proxy_deg": 87.5,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.08097,
+          23.41146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-022",
+        "year": 1988,
+        "timestamp": "1988-01-19T15:15:00Z",
+        "magnitude": 3.1,
+        "depth_km": 7.4,
+        "strike_proxy_deg": 95.0,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.23351,
+          23.37726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-023",
+        "year": 1999,
+        "timestamp": "1999-04-20T14:15:00Z",
+        "magnitude": 3.3,
+        "depth_km": 7.4,
+        "strike_proxy_deg": 78.2,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.10096,
+          23.375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-024",
+        "year": 2024,
+        "timestamp": "2024-03-07T21:15:00Z",
+        "magnitude": 3.9,
+        "depth_km": 20.2,
+        "strike_proxy_deg": 78.5,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.3495,
+          23.39906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-025",
+        "year": 2001,
+        "timestamp": "2001-01-11T16:15:00Z",
+        "magnitude": 2.6,
+        "depth_km": 17.7,
+        "strike_proxy_deg": 90.3,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.22356,
+          23.38722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-026",
+        "year": 2022,
+        "timestamp": "2022-03-10T00:15:00Z",
+        "magnitude": 4.0,
+        "depth_km": 6.9,
+        "strike_proxy_deg": 69.7,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.27816,
+          23.42732
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-027",
+        "year": 1987,
+        "timestamp": "1987-06-16T18:15:00Z",
+        "magnitude": 4.3,
+        "depth_km": 14.8,
+        "strike_proxy_deg": 70.2,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.19237,
+          23.40165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-028",
+        "year": 2018,
+        "timestamp": "2018-04-14T18:15:00Z",
+        "magnitude": 3.0,
+        "depth_km": 15.6,
+        "strike_proxy_deg": 80.3,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.1673,
+          23.38444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-029",
+        "year": 2001,
+        "timestamp": "2001-09-05T22:15:00Z",
+        "magnitude": 4.8,
+        "depth_km": 24.9,
+        "strike_proxy_deg": 71.8,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.29234,
+          23.40457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-030",
+        "year": 2002,
+        "timestamp": "2002-08-15T05:15:00Z",
+        "magnitude": 2.1,
+        "depth_km": 4.6,
+        "strike_proxy_deg": 86.9,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.17048,
+          23.37128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-031",
+        "year": 2024,
+        "timestamp": "2024-12-09T10:15:00Z",
+        "magnitude": 4.1,
+        "depth_km": 11.3,
+        "strike_proxy_deg": 79.0,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.32917,
+          23.40059
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-032",
+        "year": 2006,
+        "timestamp": "2006-12-09T23:15:00Z",
+        "magnitude": 4.4,
+        "depth_km": 22.7,
+        "strike_proxy_deg": 81.8,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.14068,
+          23.35969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-033",
+        "year": 1996,
+        "timestamp": "1996-11-21T02:15:00Z",
+        "magnitude": 3.8,
+        "depth_km": 9.8,
+        "strike_proxy_deg": 78.5,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.09739,
+          23.3946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-034",
+        "year": 1987,
+        "timestamp": "1987-02-18T10:15:00Z",
+        "magnitude": 2.7,
+        "depth_km": 5.0,
+        "strike_proxy_deg": 78.8,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.19342,
+          23.39408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-035",
+        "year": 2016,
+        "timestamp": "2016-11-21T07:15:00Z",
+        "magnitude": 4.6,
+        "depth_km": 22.5,
+        "strike_proxy_deg": 79.4,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.21727,
+          23.38062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-036",
+        "year": 2017,
+        "timestamp": "2017-08-11T16:15:00Z",
+        "magnitude": 3.4,
+        "depth_km": 20.9,
+        "strike_proxy_deg": 80.8,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.08002,
+          23.38567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-SWF-037",
+        "year": 2001,
+        "timestamp": "2001-06-26T09:15:00Z",
+        "magnitude": 4.1,
+        "depth_km": 22.8,
+        "strike_proxy_deg": 85.1,
+        "source_fault": "REF-SWF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.11977,
+          23.38424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-000",
+        "year": 2023,
+        "timestamp": "2023-09-19T20:15:00Z",
+        "magnitude": 3.3,
+        "depth_km": 24.8,
+        "strike_proxy_deg": 110.5,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.60767,
+          23.46114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-001",
+        "year": 2001,
+        "timestamp": "2001-01-05T00:15:00Z",
+        "magnitude": 4.8,
+        "depth_km": 17.6,
+        "strike_proxy_deg": 106.0,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.6096,
+          23.43066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-002",
+        "year": 2007,
+        "timestamp": "2007-09-03T17:15:00Z",
+        "magnitude": 3.3,
+        "depth_km": 9.5,
+        "strike_proxy_deg": 115.5,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.60231,
+          23.43904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-003",
+        "year": 1999,
+        "timestamp": "1999-07-13T08:15:00Z",
+        "magnitude": 4.2,
+        "depth_km": 24.4,
+        "strike_proxy_deg": 113.8,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.53567,
+          23.44035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-004",
+        "year": 2020,
+        "timestamp": "2020-07-13T11:15:00Z",
+        "magnitude": 4.4,
+        "depth_km": 11.1,
+        "strike_proxy_deg": 107.3,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.44343,
+          23.53968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-005",
+        "year": 2026,
+        "timestamp": "2026-03-07T16:15:00Z",
+        "magnitude": 3.4,
+        "depth_km": 17.9,
+        "strike_proxy_deg": 112.4,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.51142,
+          23.4817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-006",
+        "year": 2001,
+        "timestamp": "2001-10-27T12:15:00Z",
+        "magnitude": 5.3,
+        "depth_km": 22.5,
+        "strike_proxy_deg": 110.6,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.44968,
+          23.53724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-007",
+        "year": 1987,
+        "timestamp": "1987-01-07T15:15:00Z",
+        "magnitude": 2.8,
+        "depth_km": 10.4,
+        "strike_proxy_deg": 113.1,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.5154,
+          23.53761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-008",
+        "year": 1990,
+        "timestamp": "1990-02-25T22:15:00Z",
+        "magnitude": 3.5,
+        "depth_km": 20.0,
+        "strike_proxy_deg": 103.2,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.54902,
+          23.50662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-009",
+        "year": 2023,
+        "timestamp": "2023-08-16T01:15:00Z",
+        "magnitude": 3.2,
+        "depth_km": 17.2,
+        "strike_proxy_deg": 104.1,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.47428,
+          23.51174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-010",
+        "year": 2011,
+        "timestamp": "2011-05-05T01:15:00Z",
+        "magnitude": 2.3,
+        "depth_km": 19.4,
+        "strike_proxy_deg": 102.4,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.54634,
+          23.50105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-011",
+        "year": 2026,
+        "timestamp": "2026-02-23T16:15:00Z",
+        "magnitude": 5.1,
+        "depth_km": 5.0,
+        "strike_proxy_deg": 118.4,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.48585,
+          23.49198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-012",
+        "year": 2025,
+        "timestamp": "2025-12-26T15:15:00Z",
+        "magnitude": 3.4,
+        "depth_km": 18.5,
+        "strike_proxy_deg": 119.1,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.69418,
+          23.42972
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-013",
+        "year": 2020,
+        "timestamp": "2020-06-21T19:15:00Z",
+        "magnitude": 4.7,
+        "depth_km": 21.0,
+        "strike_proxy_deg": 115.2,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.58981,
+          23.46733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-014",
+        "year": 2010,
+        "timestamp": "2010-06-24T20:15:00Z",
+        "magnitude": 3.9,
+        "depth_km": 4.1,
+        "strike_proxy_deg": 121.3,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.66163,
+          23.41157
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-VGD-015",
+        "year": 2005,
+        "timestamp": "2005-02-16T14:15:00Z",
+        "magnitude": 2.4,
+        "depth_km": 23.6,
+        "strike_proxy_deg": 117.4,
+        "source_fault": "REF-VGD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.43138,
+          23.55558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-000",
+        "year": 2008,
+        "timestamp": "2008-05-04T19:15:00Z",
+        "magnitude": 4.7,
+        "depth_km": 21.8,
+        "strike_proxy_deg": 89.6,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.93411,
+          23.53031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-001",
+        "year": 2007,
+        "timestamp": "2007-05-04T03:15:00Z",
+        "magnitude": 2.7,
+        "depth_km": 8.9,
+        "strike_proxy_deg": 92.8,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.76862,
+          23.54223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-002",
+        "year": 2015,
+        "timestamp": "2015-01-06T02:15:00Z",
+        "magnitude": 4.5,
+        "depth_km": 15.8,
+        "strike_proxy_deg": 106.2,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.82721,
+          23.5516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-003",
+        "year": 2018,
+        "timestamp": "2018-05-22T06:15:00Z",
+        "magnitude": 4.2,
+        "depth_km": 7.9,
+        "strike_proxy_deg": 93.5,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.68457,
+          23.58271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-004",
+        "year": 2005,
+        "timestamp": "2005-11-02T06:15:00Z",
+        "magnitude": 2.7,
+        "depth_km": 16.8,
+        "strike_proxy_deg": 94.2,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.74582,
+          23.56267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-005",
+        "year": 2026,
+        "timestamp": "2026-01-23T23:15:00Z",
+        "magnitude": 3.9,
+        "depth_km": 13.7,
+        "strike_proxy_deg": 101.2,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.84853,
+          23.528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-006",
+        "year": 1994,
+        "timestamp": "1994-05-18T00:15:00Z",
+        "magnitude": 2.1,
+        "depth_km": 17.4,
+        "strike_proxy_deg": 92.9,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.76904,
+          23.5495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-007",
+        "year": 2001,
+        "timestamp": "2001-07-19T19:15:00Z",
+        "magnitude": 5.7,
+        "depth_km": 10.5,
+        "strike_proxy_deg": 96.9,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.74299,
+          23.53424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-008",
+        "year": 2001,
+        "timestamp": "2001-09-01T03:15:00Z",
+        "magnitude": 4.2,
+        "depth_km": 14.5,
+        "strike_proxy_deg": 93.4,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.60939,
+          23.55755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-009",
+        "year": 1991,
+        "timestamp": "1991-08-20T22:15:00Z",
+        "magnitude": 3.9,
+        "depth_km": 21.0,
+        "strike_proxy_deg": 93.1,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.6287,
+          23.58654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-010",
+        "year": 1994,
+        "timestamp": "1994-05-04T16:15:00Z",
+        "magnitude": 3.3,
+        "depth_km": 8.8,
+        "strike_proxy_deg": 91.2,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.65192,
+          23.54811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-011",
+        "year": 2001,
+        "timestamp": "2001-07-19T22:15:00Z",
+        "magnitude": 5.8,
+        "depth_km": 15.2,
+        "strike_proxy_deg": 88.0,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.71271,
+          23.55865
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-012",
+        "year": 2024,
+        "timestamp": "2024-12-05T14:15:00Z",
+        "magnitude": 3.1,
+        "depth_km": 5.2,
+        "strike_proxy_deg": 92.0,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.84188,
+          23.54377
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-013",
+        "year": 2004,
+        "timestamp": "2004-03-12T14:15:00Z",
+        "magnitude": 4.2,
+        "depth_km": 13.5,
+        "strike_proxy_deg": 85.7,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.61173,
+          23.55625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-014",
+        "year": 2020,
+        "timestamp": "2020-06-25T14:15:00Z",
+        "magnitude": 3.9,
+        "depth_km": 16.0,
+        "strike_proxy_deg": 93.3,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.97855,
+          23.54369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-015",
+        "year": 2025,
+        "timestamp": "2025-04-13T05:15:00Z",
+        "magnitude": 4.8,
+        "depth_km": 11.0,
+        "strike_proxy_deg": 102.7,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.80574,
+          23.53498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-016",
+        "year": 2002,
+        "timestamp": "2002-01-08T05:15:00Z",
+        "magnitude": 4.2,
+        "depth_km": 23.4,
+        "strike_proxy_deg": 83.6,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.80486,
+          23.52658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-BCF-017",
+        "year": 1989,
+        "timestamp": "1989-12-13T12:15:00Z",
+        "magnitude": 3.6,
+        "depth_km": 8.5,
+        "strike_proxy_deg": 93.1,
+        "source_fault": "REF-BCF"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.9242,
+          23.55545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-000",
+        "year": 2002,
+        "timestamp": "2002-10-21T06:15:00Z",
+        "magnitude": 3.2,
+        "depth_km": 6.2,
+        "strike_proxy_deg": 48.1,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.08282,
+          23.1542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-001",
+        "year": 1996,
+        "timestamp": "1996-06-12T12:15:00Z",
+        "magnitude": 5.3,
+        "depth_km": 18.3,
+        "strike_proxy_deg": 49.0,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.13579,
+          23.26881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-002",
+        "year": 2011,
+        "timestamp": "2011-06-23T05:15:00Z",
+        "magnitude": 4.8,
+        "depth_km": 25.9,
+        "strike_proxy_deg": 39.3,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.20449,
+          23.29909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-003",
+        "year": 2012,
+        "timestamp": "2012-11-06T19:15:00Z",
+        "magnitude": 3.8,
+        "depth_km": 15.7,
+        "strike_proxy_deg": 47.6,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.06416,
+          23.1945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-004",
+        "year": 2001,
+        "timestamp": "2001-08-21T04:15:00Z",
+        "magnitude": 5.5,
+        "depth_km": 14.0,
+        "strike_proxy_deg": 53.2,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.12089,
+          23.21573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-005",
+        "year": 2025,
+        "timestamp": "2025-09-05T06:15:00Z",
+        "magnitude": 4.3,
+        "depth_km": 5.6,
+        "strike_proxy_deg": 48.3,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.0597,
+          23.14637
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-006",
+        "year": 2001,
+        "timestamp": "2001-06-10T18:15:00Z",
+        "magnitude": 5.3,
+        "depth_km": 15.4,
+        "strike_proxy_deg": 59.2,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.1793,
+          23.26828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-007",
+        "year": 2008,
+        "timestamp": "2008-01-09T14:15:00Z",
+        "magnitude": 2.6,
+        "depth_km": 9.8,
+        "strike_proxy_deg": 49.1,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.97561,
+          23.1131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-008",
+        "year": 1998,
+        "timestamp": "1998-01-03T09:15:00Z",
+        "magnitude": 2.5,
+        "depth_km": 18.5,
+        "strike_proxy_deg": 44.8,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.16444,
+          23.28206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-009",
+        "year": 2013,
+        "timestamp": "2013-08-18T15:15:00Z",
+        "magnitude": 3.9,
+        "depth_km": 21.0,
+        "strike_proxy_deg": 44.5,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.07198,
+          23.19499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-010",
+        "year": 2002,
+        "timestamp": "2002-03-16T20:15:00Z",
+        "magnitude": 4.8,
+        "depth_km": 22.4,
+        "strike_proxy_deg": 46.8,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.21056,
+          23.2974
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-011",
+        "year": 2025,
+        "timestamp": "2025-11-01T04:15:00Z",
+        "magnitude": 3.6,
+        "depth_km": 14.6,
+        "strike_proxy_deg": 53.7,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.06574,
+          23.15854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-012",
+        "year": 2004,
+        "timestamp": "2004-01-24T08:15:00Z",
+        "magnitude": 3.0,
+        "depth_km": 11.8,
+        "strike_proxy_deg": 52.3,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.035,
+          23.17771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-013",
+        "year": 2018,
+        "timestamp": "2018-03-20T16:15:00Z",
+        "magnitude": 3.8,
+        "depth_km": 24.5,
+        "strike_proxy_deg": 55.2,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.1342,
+          23.25054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-REF-ART-014",
+        "year": 2016,
+        "timestamp": "2016-03-22T14:15:00Z",
+        "magnitude": 2.1,
+        "depth_km": 8.5,
+        "strike_proxy_deg": 46.1,
+        "source_fault": "REF-ART"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.17678,
+          23.26119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-000",
+        "year": 2012,
+        "timestamp": "2012-06-15T08:00:00Z",
+        "magnitude": 2.8,
+        "depth_km": 28.8,
+        "strike_proxy_deg": 58.6,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.29591,
+          23.64307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-001",
+        "year": 2012,
+        "timestamp": "2012-06-15T08:00:00Z",
+        "magnitude": 2.9,
+        "depth_km": 15.5,
+        "strike_proxy_deg": 162.8,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.61732,
+          23.29457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-002",
+        "year": 1997,
+        "timestamp": "1997-06-15T08:00:00Z",
+        "magnitude": 3.1,
+        "depth_km": 10.7,
+        "strike_proxy_deg": 133.5,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.43187,
+          23.26908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-003",
+        "year": 2022,
+        "timestamp": "2022-06-15T08:00:00Z",
+        "magnitude": 3.2,
+        "depth_km": 14.0,
+        "strike_proxy_deg": 159.5,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.41997,
+          23.12754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-004",
+        "year": 2015,
+        "timestamp": "2015-06-15T08:00:00Z",
+        "magnitude": 3.4,
+        "depth_km": 11.7,
+        "strike_proxy_deg": 9.4,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.35423,
+          23.18802
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-005",
+        "year": 1988,
+        "timestamp": "1988-06-15T08:00:00Z",
+        "magnitude": 2.9,
+        "depth_km": 19.2,
+        "strike_proxy_deg": 97.5,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.97324,
+          23.5164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-006",
+        "year": 2016,
+        "timestamp": "2016-06-15T08:00:00Z",
+        "magnitude": 3.1,
+        "depth_km": 12.9,
+        "strike_proxy_deg": 179.1,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.16963,
+          23.19272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-007",
+        "year": 1985,
+        "timestamp": "1985-06-15T08:00:00Z",
+        "magnitude": 2.9,
+        "depth_km": 31.2,
+        "strike_proxy_deg": 15.7,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.56024,
+          23.36209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-008",
+        "year": 2003,
+        "timestamp": "2003-06-15T08:00:00Z",
+        "magnitude": 3.2,
+        "depth_km": 27.5,
+        "strike_proxy_deg": 5.0,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.32781,
+          23.6298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-009",
+        "year": 2008,
+        "timestamp": "2008-06-15T08:00:00Z",
+        "magnitude": 2.9,
+        "depth_km": 31.6,
+        "strike_proxy_deg": 98.6,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.94837,
+          23.35352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-010",
+        "year": 2011,
+        "timestamp": "2011-06-15T08:00:00Z",
+        "magnitude": 2.2,
+        "depth_km": 27.2,
+        "strike_proxy_deg": 95.2,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.925,
+          23.35519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-011",
+        "year": 2021,
+        "timestamp": "2021-06-15T08:00:00Z",
+        "magnitude": 2.3,
+        "depth_km": 8.2,
+        "strike_proxy_deg": 136.3,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.92806,
+          23.41294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-012",
+        "year": 1988,
+        "timestamp": "1988-06-15T08:00:00Z",
+        "magnitude": 3.2,
+        "depth_km": 24.5,
+        "strike_proxy_deg": 151.4,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.26643,
+          23.21091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-013",
+        "year": 2005,
+        "timestamp": "2005-06-15T08:00:00Z",
+        "magnitude": 3.0,
+        "depth_km": 20.2,
+        "strike_proxy_deg": 1.0,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.11766,
+          23.44898
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-014",
+        "year": 1993,
+        "timestamp": "1993-06-15T08:00:00Z",
+        "magnitude": 2.9,
+        "depth_km": 24.8,
+        "strike_proxy_deg": 171.6,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.43198,
+          23.62132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-015",
+        "year": 1992,
+        "timestamp": "1992-06-15T08:00:00Z",
+        "magnitude": 3.3,
+        "depth_km": 22.3,
+        "strike_proxy_deg": 136.3,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.97321,
+          23.15342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-016",
+        "year": 1994,
+        "timestamp": "1994-06-15T08:00:00Z",
+        "magnitude": 2.4,
+        "depth_km": 8.3,
+        "strike_proxy_deg": 6.6,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.77318,
+          23.69815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-017",
+        "year": 2021,
+        "timestamp": "2021-06-15T08:00:00Z",
+        "magnitude": 2.2,
+        "depth_km": 21.5,
+        "strike_proxy_deg": 55.2,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.79713,
+          23.28241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-018",
+        "year": 2021,
+        "timestamp": "2021-06-15T08:00:00Z",
+        "magnitude": 2.0,
+        "depth_km": 15.5,
+        "strike_proxy_deg": 98.0,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.98977,
+          23.70223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-019",
+        "year": 1986,
+        "timestamp": "1986-06-15T08:00:00Z",
+        "magnitude": 3.4,
+        "depth_km": 31.0,
+        "strike_proxy_deg": 0.4,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.95816,
+          23.58498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-020",
+        "year": 2000,
+        "timestamp": "2000-06-15T08:00:00Z",
+        "magnitude": 3.2,
+        "depth_km": 12.8,
+        "strike_proxy_deg": 24.2,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.48689,
+          23.47877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-021",
+        "year": 2014,
+        "timestamp": "2014-06-15T08:00:00Z",
+        "magnitude": 2.3,
+        "depth_km": 9.4,
+        "strike_proxy_deg": 13.0,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.59804,
+          23.24872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-022",
+        "year": 2023,
+        "timestamp": "2023-06-15T08:00:00Z",
+        "magnitude": 2.2,
+        "depth_km": 13.4,
+        "strike_proxy_deg": 7.6,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.57785,
+          23.46687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-023",
+        "year": 2005,
+        "timestamp": "2005-06-15T08:00:00Z",
+        "magnitude": 2.5,
+        "depth_km": 23.8,
+        "strike_proxy_deg": 6.1,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.78006,
+          23.35827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-024",
+        "year": 1998,
+        "timestamp": "1998-06-15T08:00:00Z",
+        "magnitude": 2.8,
+        "depth_km": 19.2,
+        "strike_proxy_deg": 164.4,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.6618,
+          23.18079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-025",
+        "year": 2016,
+        "timestamp": "2016-06-15T08:00:00Z",
+        "magnitude": 3.6,
+        "depth_km": 8.6,
+        "strike_proxy_deg": 51.8,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.3007,
+          23.15171
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-026",
+        "year": 2024,
+        "timestamp": "2024-06-15T08:00:00Z",
+        "magnitude": 2.8,
+        "depth_km": 21.7,
+        "strike_proxy_deg": 146.0,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.09425,
+          23.40349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-027",
+        "year": 2017,
+        "timestamp": "2017-06-15T08:00:00Z",
+        "magnitude": 2.6,
+        "depth_km": 20.7,
+        "strike_proxy_deg": 40.5,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.19436,
+          23.66643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-028",
+        "year": 1999,
+        "timestamp": "1999-06-15T08:00:00Z",
+        "magnitude": 3.0,
+        "depth_km": 19.6,
+        "strike_proxy_deg": 92.7,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.92801,
+          23.43312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-029",
+        "year": 2003,
+        "timestamp": "2003-06-15T08:00:00Z",
+        "magnitude": 2.3,
+        "depth_km": 25.1,
+        "strike_proxy_deg": 36.9,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.6921,
+          23.54592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-030",
+        "year": 2007,
+        "timestamp": "2007-06-15T08:00:00Z",
+        "magnitude": 2.7,
+        "depth_km": 24.0,
+        "strike_proxy_deg": 172.9,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.61134,
+          23.4915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-031",
+        "year": 1999,
+        "timestamp": "1999-06-15T08:00:00Z",
+        "magnitude": 2.5,
+        "depth_km": 24.7,
+        "strike_proxy_deg": 107.5,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.98354,
+          23.68252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-032",
+        "year": 2015,
+        "timestamp": "2015-06-15T08:00:00Z",
+        "magnitude": 2.0,
+        "depth_km": 26.7,
+        "strike_proxy_deg": 34.2,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.75209,
+          23.39978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-033",
+        "year": 1998,
+        "timestamp": "1998-06-15T08:00:00Z",
+        "magnitude": 3.6,
+        "depth_km": 31.3,
+        "strike_proxy_deg": 31.9,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.80761,
+          23.49054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-034",
+        "year": 2020,
+        "timestamp": "2020-06-15T08:00:00Z",
+        "magnitude": 2.4,
+        "depth_km": 12.8,
+        "strike_proxy_deg": 97.8,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.1624,
+          23.63568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-035",
+        "year": 2022,
+        "timestamp": "2022-06-15T08:00:00Z",
+        "magnitude": 2.9,
+        "depth_km": 30.2,
+        "strike_proxy_deg": 145.7,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.5098,
+          23.58583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "EQ-BG-036",
+        "year": 2017,
+        "timestamp": "2017-06-15T08:00:00Z",
+        "magnitude": 2.3,
+        "depth_km": 21.7,
+        "strike_proxy_deg": 164.3,
+        "source_fault": "background"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.00873,
+          23.45356
+        ]
+      }
+    }
+  ]
+}

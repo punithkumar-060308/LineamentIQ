@@ -1,0 +1,43 @@
+# LineamentIQ Transparent Rule-Based Scoring & Threshold Configuration
+# Every parameter here is logged in Run provenance and editable live in Sensitivity Lab.
+
+version: "1.0.0"
+
+weights:
+  terrain_score: 0.22
+  optical_score: 0.16
+  sar_score: 0.18
+  stream_agreement: 0.14
+  scale_persistence: 0.08
+  scarp_sharpness: 0.07
+  drainage_offset_score: 0.06
+  seismicity_score: 0.05
+  deformation_score: 0.04
+
+penalties:
+  anthropogenic_overlap: 0.42
+
+thresholds:
+  min_candidate_length_m: 13500.0
+  min_confidence_display: 0.25
+  collinear_angle_tol_deg: 13.5
+  collinear_corridor_m: 1200.0
+  collinear_gap_m: 4200.0
+  fusion_corridor_m: 3200.0
+  fusion_angle_tol_deg: 20.0
+  anthropogenic_buffer_m: 1200.0
+  anthropogenic_angle_tol_deg: 14.0
+  seismicity_corridor_m: 6500.0
+  validation_tolerance_m: 1500.0
+
+blind_spot:
+  ndvi_dense_veg: 0.48
+  slope_low_relief_deg: 0.55
+  cloud_gap_thresh: 0.40
+  sar_layover_slope_deg: 24.0
+  min_polygon_area_km2: 6.0
+
+uncertainty:
+  bootstrap_iterations: 100
+  weight_jitter_frac: 0.20
+  feature_noise_std: 0.05

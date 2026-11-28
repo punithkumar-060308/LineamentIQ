@@ -1,0 +1,167 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "REF-KMF",
+        "name": "Kachchh Mainland Fault (KMF)",
+        "concealed": false,
+        "activity_hint": "likely_active",
+        "length_km": 70.23
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            69.46,
+            23.39
+          ],
+          [
+            69.78,
+            23.35
+          ],
+          [
+            70.14,
+            23.3
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "REF-KHF",
+        "name": "Katrol Hill Fault (KHF)",
+        "concealed": false,
+        "activity_hint": "likely_active",
+        "length_km": 54.37
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            69.5,
+            23.17
+          ],
+          [
+            69.77,
+            23.16
+          ],
+          [
+            70.03,
+            23.14
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "REF-SWF",
+        "name": "South Wagad Fault Zone (SWF)",
+        "concealed": false,
+        "activity_hint": "likely_active",
+        "length_km": 36.04
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            70.06,
+            23.38
+          ],
+          [
+            70.24,
+            23.4
+          ],
+          [
+            70.41,
+            23.42
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "REF-VGD",
+        "name": "Vigodi\u2013Gora Dungar Fault",
+        "concealed": false,
+        "activity_hint": "possibly_active",
+        "length_km": 35.71
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            69.39,
+            23.54
+          ],
+          [
+            69.56,
+            23.47
+          ],
+          [
+            69.71,
+            23.41
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "REF-BCF",
+        "name": "Banni Concealed Basement Fault",
+        "concealed": true,
+        "activity_hint": "possibly_active",
+        "length_km": 45.13
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            69.56,
+            23.57
+          ],
+          [
+            69.78,
+            23.55
+          ],
+          [
+            70.0,
+            23.53
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "code": "REF-ART",
+        "name": "Anjar\u2013Rapar Transverse Lineament",
+        "concealed": false,
+        "activity_hint": "possibly_active",
+        "length_km": 36.11
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            69.96,
+            23.1
+          ],
+          [
+            70.1,
+            23.21
+          ],
+          [
+            70.23,
+            23.31
+          ]
+        ]
+      }
+    }
+  ]
+}

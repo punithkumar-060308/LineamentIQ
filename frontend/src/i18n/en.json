@@ -1,0 +1,50 @@
+{
+  "appTitle": "LineamentIQ",
+  "appSubtitle": "Active Fault & Lineament Atlas • Kachchh, Gujarat",
+  "disclaimerShort": "Indicative candidates only — requires expert review & field verification. Not a seismic hazard determination.",
+  "hero": {
+    "badge": "GSH-ISR-01 • Institute of Seismological Research",
+    "headline": "Map concealed faults. Explain every score. Expose every blind spot.",
+    "subhead": "Expert-in-the-loop multi-sensor lineament fusion across Optical, Terrain, and SAR streams with tamper-evident provenance.",
+    "launchDemo": "Launch 90s Guided Demo",
+    "startNew": "Enter Mission Control",
+    "statCandidates": "Candidates Found",
+    "statBlindSpot": "Blind-Spot Area",
+    "statF1": "Validation F1"
+  },
+  "tabs": {
+    "layers": "Layers",
+    "candidates": "Candidates",
+    "evidence": "Evidence",
+    "sensitivity": "Sensitivity",
+    "validation": "Validation",
+    "sites": "Site Shield",
+    "next_look": "Next Look",
+    "provenance": "Ledger"
+  },
+  "roles": {
+    "analyst": "Analyst (Propose)",
+    "senior_reviewer": "Senior Reviewer (Approve)"
+  },
+  "actions": {
+    "runPipeline": "Run 16-Stage Pipeline",
+    "fetchReal": "Fetch Live STAC/USGS",
+    "benchmark": "Judges' Benchmark",
+    "fly3d": "3D Terrain",
+    "flyAlong": "Fly Along Fault",
+    "faultLens": "Fault Lens",
+    "swipeCompare": "Swipe Compare",
+    "blindSpotRadar": "Blind-Spot Radar",
+    "disagreement": "Disagreement Map",
+    "siteShieldPin": "Drop Site Shield Pin",
+    "proposeAccept": "Propose Accept",
+    "proposeReject": "Propose Reject",
+    "approveAccept": "Approve Accept",
+    "approveReject": "Approve Reject",
+    "editVertices": "Edit Vertices",
+    "split": "Split",
+    "merge": "Merge",
+    "undo": "Undo",
+    "revert": "Revert Original"
+  }
+}
